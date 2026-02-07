@@ -1,0 +1,9 @@
+{
+    "executionEnvironments": [
+        {
+            "root": "."
+        }
+    ],
+    "reportMissingImports": "information",
+    "reportMissingTypeStubs": false
+}
